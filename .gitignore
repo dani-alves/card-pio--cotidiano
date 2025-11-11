@@ -1,0 +1,27 @@
+# Dependências Node.js
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variáveis de ambiente (IMPORTANTE - não enviar credenciais!)
+.env
+.env.local
+.env.*.local
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Outros
+dist/
+build/
+.cache/
+
+cors
